@@ -58,12 +58,12 @@ export const PROFILE = {
     "Copywriting",
   ],
   softwares: [
-    { code: "Ps", name: "Photoshop" },
-    { code: "Pr", name: "Premiere Pro" },
-    { code: "Lr", name: "Lightroom" },
-    { code: "Cc", name: "CapCut" },
     { code: "Cv", name: "Canva" },
-    { code: "Fg", name: "Figma" },
+    { code: "Cd", name: "CorelDRAW" },
+    { code: "Ps", name: "Photoshop" },
+    { code: "Cc", name: "CapCut" },
+    { code: "Gd", name: "Google Docs / Sheet" },
+    { code: "Ms", name: "MS. Office" },
   ],
   languages: [
     { name: "Bahasa Indonesia", level: "Native" },

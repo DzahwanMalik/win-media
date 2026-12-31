@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Download, ArrowUpRight } from "lucide-react";
 import { PROFILE, EXPERIENCES } from "../data/portfolio";
+import { SoftwareLogo } from "./SoftwareLogo";
 
 export function AboutMe() {
   return (
@@ -180,15 +181,22 @@ export function AboutMe() {
                 >
                   SOFTWARE SKILLS
                 </h3>
-                <div className="flex flex-wrap gap-2.5">
+                <div className="flex flex-wrap gap-3">
                   {PROFILE.softwares.map((sw) => (
-                    <span
+                    <div
                       key={sw.code}
-                      title={sw.name}
-                      className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#D8D8D8] text-[#1A1A1A] font-black text-sm tracking-tight hover:bg-white transition-colors"
+                      className="flex flex-col items-center gap-1.5 w-[4.25rem] text-center"
                     >
-                      {sw.code}
-                    </span>
+                      <span
+                        title={sw.name}
+                        className="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-[#D8D8D8] text-[#1A1A1A] hover:bg-white transition-colors"
+                      >
+                        <SoftwareLogo code={sw.code} className="w-6 h-6" />
+                      </span>
+                      <span className="text-[10px] leading-tight text-[#A6A6A6]">
+                        {sw.name}
+                      </span>
+                    </div>
                   ))}
                 </div>
               </div>
